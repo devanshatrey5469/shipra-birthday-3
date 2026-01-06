@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff0f5;
+  text-align: center;
+  overflow: hidden;
+}
+
+.slide {
+  display: none;
+  padding: 50px 20px;
+}
+
+.slide.active {
+  display: block;
+}
+
+h1, h2 {
+  color: #ff6f91;
+}
+
+p {
+  font-size: 18px;
+  color: #444;
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px 24px;
+  border: none;
+  background: #ff9aa2;
+  color: white;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.photos img {
+  width: 120px;
+  margin: 10px;
+  border-radius: 15px;
+}
+
+.balloons::before {
+  content: "🎈 🎈 🎈 🎈 🎈";
+  position: absolute;
+  bottom: -50px;
+  width: 100%;
+  font-size: 40px;
+  animation: float 6s infinite linear;
+}
+
+@keyframes float {
+  from { bottom: -50px; }
+  to { bottom: 100%; }
+}
